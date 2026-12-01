@@ -54,5 +54,12 @@
         "shares": 90,
         "cost_price": 218,
         "market": "US"
+    },
+    {
+        "name": "台積電",
+        "ticker": "2330",
+        "shares": 1000,
+        "cost_price": 2350,
+        "market": "TW"
     }
 ]
