@@ -68,5 +68,12 @@
         "shares": 12000,
         "cost_price": 35.8,
         "market": "TW"
+    },
+    {
+        "name": "QQQ",
+        "ticker": "QQQ",
+        "shares": 150,
+        "cost_price": 638,
+        "market": "US"
     }
 ]
