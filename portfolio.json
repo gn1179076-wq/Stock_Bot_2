@@ -61,5 +61,12 @@
         "shares": 1000,
         "cost_price": 2350,
         "market": "TW"
+    },
+    {
+        "name": "永豐金",
+        "ticker": "2890",
+        "shares": 12000,
+        "cost_price": 35.8,
+        "market": "TW"
     }
 ]
