@@ -137,5 +137,11 @@
         "purchase_date": "2026-08-18",
         "warranty_months": 24,
         "fee": "75"
+    },
+    {
+        "name": "倍思伸縮頭 45/65W",
+        "purchase_date": "2026-04-04",
+        "warranty_months": 36,
+        "receipt": "receipts/Screenshot 2026-12-13 160625.png"
     }
 ]
